@@ -1,0 +1,12 @@
+{
+  "wap": "0.166.0",
+  "project": "second-project",
+  "agency": {
+    "slug": "trial",
+    "remote": "ssh://git@192.168.2.99:2280/agency-31a1f4c6b035/records.git"
+  },
+  "records_dir": "projects/second-project",
+  "notebook": "docs/diary.md",
+  "notebook_owner": "architect",
+  "linked_repos": []
+}
